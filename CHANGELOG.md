@@ -1,19 +1,19 @@
 # New things in 2.2.5:
 
-## ==== New Features ====
+### ==== New Features ====
 1. Entrust Certificates collector
 2. CertSpotter collector
 3. SSL identification on portscan & url generation
 4. Reverse DNS submodule
 5. Diff on resolved domains from previous run
 
-## ==== Bug Fixes ====
+### ==== Bug Fixes ====
 1. Rewrite of the wildcard identification mechanism
 2. Exception handling on Censys collector
 3. Convert to lowercase and unique after final list is merged
 4. ASN and WHOIS checks are only performed on public resolved IPs
 
-## ==== Misc ====
+### ==== Misc ====
 1. Updated requirements.txt
 2. Updated README.md
 3. Removed --show-wildcards option
