@@ -1,3 +1,14 @@
+# New things in 2.3.4:
+
+### ==== Bug Fixes ====
+1. Improved exception handling
+2. Fixed a bug on argument validity checks
+3. Fixed a bug on wildcard identification
+
+### ==== Misc ====
+1. Updated requirements
+2. Updated README
+
 # New things in 2.3.3:
 
 ### ==== New Features ====
