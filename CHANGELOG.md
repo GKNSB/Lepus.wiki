@@ -1,3 +1,12 @@
+# New things in 2.3.5:
+
+### ==== Bug Fixes ====
+1. Improved exception handling for Riddler collector
+2. Redesigned the wildcard identification to catch true negatives that were missed
+
+### ==== Misc ====
+1. Added .gitignore
+
 # New things in 2.3.4:
 
 ### ==== Bug Fixes ====
