@@ -1,3 +1,14 @@
+# New things in 2.3.6:
+
+### ==== New Features ====
+1. Replaced ASN and WHOIS modules with a single module that performs RDAP lookups
+
+### ==== Misc ====
+1. Added diff checks on wildcard identification
+2. Moved diff check with old findings before the execution of RDAP module
+3. Changed some output in order to be consistent across all modules
+4. Updated README.md
+
 # New things in 2.3.5:
 
 ### ==== Bug Fixes ====
