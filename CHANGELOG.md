@@ -1,3 +1,16 @@
+# New things in 2.3.7:
+
+### ==== New Features ====
+1. Historic diff logs
+
+### ==== Bug Fixes ====
+1. Double allocations in permutations
+
+### ==== Misc ====
+1. Minor tweak on permutations
+2. Updated requirements
+3. New subdomain wordlist
+
 # New things in 2.3.6:
 
 ### ==== New Features ====
