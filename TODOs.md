@@ -1,7 +1,7 @@
 # Some TODOs:
 
-1. Alternate identification methods (e.x. zone transfer)
-2. ~~Accept ASNs as a parameter on reverse mode~~
-3. Takeover module
+1. Alternate identification methods
+2. Add support for Python 3 [On the works]
+3. Takeover module [On the works]
 4. Screenshot and reporting module
 5. Better README
